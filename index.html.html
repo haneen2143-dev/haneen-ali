@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>نموذج البيانات الأساسية</title>
+</head>
+
+<body style="background-color: antiquewhite; color: rosybrown; font-weight: bold; direction: rtl; text-align: center;">
+
+    <h2>البيانات الأساسية</h2>
+
+    <form>
+        <table border="1" align="center" cellpadding="10" style="border-color: #d8a48f;">
+
+            <tr>
+                <td>الاسم الأول *</td>
+                <td><input type="text"></td>
+                <td>اسم الأب *</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>اسم الجد *</td>
+                <td><input type="text"></td>
+                <td>اسم العائلة *</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>نوع الهوية</td>
+                <td colspan="3">
+                    <input type="radio" name="id"> بطاقة أحوال
+                    <input type="radio" name="id"> إقامة
+                </td>
+            </tr>
+
+            <tr>
+                <td>رقم الهوية / الإقامة *</td>
+                <td><input type="text"></td>
+                <td>جهة العمل</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>الجنس</td>
+                <td>
+                    <input type="radio" name="gender"> ذكر
+                    <input type="radio" name="gender"> أنثى
+                </td>
+                <td>تاريخ الإصدار</td>
+                <td><input type="date"></td>
+            </tr>
+
+            <tr>
+                <td>مصدر الهوية</td>
+                <td><input type="text"></td>
+                <td>المدينة</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>الجنسية</td>
+                <td>
+                    <select>
+                        <option>سعودي</option>
+                        <option>غير سعودي</option>
+                    </select>
+                </td>
+                <td>الرمز البريدي</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td colspan="4" style="text-align:center;">
+                    <button type="submit">إرسال</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
